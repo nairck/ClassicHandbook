@@ -1,0 +1,1 @@
+{"acts":[{"k":"stand","lab":"Stand","img":"img/cat/n326_stand.webp","fw":72,"fh":96,"cols":1,"o":[30,94],"n":1,"d":[100]},{"k":"eye","lab":"Eye","img":"img/cat/n326_eye.webp","fw":72,"fh":96,"cols":6,"o":[30,94],"n":6,"d":[150,150,150,150,150,150]},{"k":"say","lab":"Say","img":"img/cat/n326_say.webp","fw":72,"fh":96,"cols":6,"o":[30,94],"n":6,"d":[150,150,150,150,150,150]}]}
